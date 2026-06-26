@@ -1,0 +1,107 @@
+[2026-06-26 14:28:08] [INFO] researchbot.database: Connected to SQLite database at C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\database.db
+[2026-06-26 14:28:08] [INFO] researchbot: Database initialized.
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.moderation
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.welcome
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.announcements
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.utility
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.logging
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.tickets
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.autoroles
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.reactionroles
+[2026-06-26 14:28:08] [INFO] researchbot: Loaded extension: cogs.research
+[2026-06-26 14:28:08] [INFO] researchbot: Persistent views registered.
+[2026-06-26 14:28:08] [ERROR] researchbot: Failed to sync application commands.
+Traceback (most recent call last):
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\main.py", line 190, in _sync_commands
+    synced = await self.tree.sync(guild=guild_obj)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\app_commands\tree.py", line 1118, in sync
+    data = await self._http.bulk_upsert_guild_commands(self.client.application_id, guild.id, payload=payload)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\http.py", line 772, in request
+    raise Forbidden(response, data)
+discord.errors.Forbidden: 403 Forbidden (error code: 50001): Missing Access
+[2026-06-26 14:28:12] [INFO] researchbot: Logged in as ResearchBot (ID: 1519645891009708093)
+[2026-06-26 14:28:12] [INFO] researchbot: Connected to 1 guild(s).
+[2026-06-26 14:29:59] [INFO] researchbot.database: Database connection closed.
+[2026-06-26 14:29:59] [INFO] researchbot: Shutdown requested via KeyboardInterrupt.
+[2026-06-26 14:30:05] [INFO] researchbot.database: Connected to SQLite database at C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\database.db
+[2026-06-26 14:30:05] [INFO] researchbot: Database initialized.
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.moderation
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.welcome
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.announcements
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.utility
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.logging
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.tickets
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.autoroles
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.reactionroles
+[2026-06-26 14:30:05] [INFO] researchbot: Loaded extension: cogs.research
+[2026-06-26 14:30:05] [INFO] researchbot: Persistent views registered.
+[2026-06-26 14:30:06] [INFO] researchbot: Synced 34 application command(s) to guild 1518453483442012341.
+[2026-06-26 14:30:10] [INFO] researchbot: Logged in as ResearchBot (ID: 1519645891009708093)
+[2026-06-26 14:30:10] [INFO] researchbot: Connected to 1 guild(s).
+[2026-06-26 14:31:41] [WARNING] researchbot.autoroles: Configured autorole ID 123456789012345678 does not exist in guild 1518453483442012341.
+[2026-06-26 14:32:05] [ERROR] researchbot: Failed to deliver error message to interaction.
+Traceback (most recent call last):
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\app_commands\commands.py", line 858, in _do_call
+    return await self._callback(self.binding, interaction, **params)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\cogs\moderation.py", line 116, in ban
+    await interaction.response.send_message(embed=embed)
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\interactions.py", line 1085, in send_message
+    data = await adapter.create_interaction_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\webhook\async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\app_commands\tree.py", line 1302, in _call
+    await command._invoke_with_namespace(interaction, namespace)
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\app_commands\commands.py", line 884, in _invoke_with_namespace
+    return await self._do_call(interaction, transformed_values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\app_commands\commands.py", line 877, in _do_call
+    raise CommandInvokeError(self, e) from e
+discord.app_commands.errors.CommandInvokeError: Command 'ban' raised an exception: NotFound: 404 Not Found (error code: 10062): Unknown interaction
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\main.py", line 279, in on_app_command_error
+    await interaction.response.send_message(embed=embed, ephemeral=True)
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\interactions.py", line 1085, in send_message
+    data = await adapter.create_interaction_response(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\venv\Lib\site-packages\discord\webhook\async_.py", line 224, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+[2026-06-26 14:41:07] [WARNING] researchbot.autoroles: Configured autorole ID 123456789012345678 does not exist in guild 1518453483442012341.
+[2026-06-26 14:41:58] [WARNING] researchbot.autoroles: Configured autorole ID 123456789012345678 does not exist in guild 1518453483442012341.
+[2026-06-26 14:49:10] [WARNING] researchbot.autoroles: Configured autorole ID 123456789012345678 does not exist in guild 1518453483442012341.
+[2026-06-26 14:51:02] [INFO] researchbot.database: Database connection closed.
+[2026-06-26 14:51:02] [INFO] researchbot: Shutdown requested via KeyboardInterrupt.
+[2026-06-26 14:51:07] [INFO] researchbot.database: Connected to SQLite database at C:\Users\sunai\Downloads\ResearchBot (1)\ResearchBot\database.db
+[2026-06-26 14:51:07] [INFO] researchbot: Database initialized.
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.moderation
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.welcome
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.announcements
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.utility
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.logging
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.tickets
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.autoroles
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.reactionroles
+[2026-06-26 14:51:07] [INFO] researchbot: Loaded extension: cogs.research
+[2026-06-26 14:51:07] [INFO] researchbot: Persistent views registered.
+[2026-06-26 14:51:07] [INFO] researchbot: Synced 34 application command(s) to guild 1518453483442012341.
+[2026-06-26 14:51:11] [INFO] researchbot: Logged in as ResearchBot (ID: 1519645891009708093)
+[2026-06-26 14:51:11] [INFO] researchbot: Connected to 1 guild(s).
+[2026-06-26 14:51:24] [WARNING] researchbot.autoroles: Configured autorole ID 123456789012345678 does not exist in guild 1518453483442012341.

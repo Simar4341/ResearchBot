@@ -1,0 +1,43 @@
+{
+  "guild_id": 123456789012345678,
+  "prefix": "!",
+  "embed_color": "0x5865F2",
+  "channels": {
+    "welcome_channel_id": 1519994345363603487,
+    "goodbye_channel_id": 123456789012345678,
+    "logs_channel_id": 123456789012345678,
+    "announcements_channel_id": 1518453484855365823,
+    "mod_log_channel_id": 123456789012345678
+  },
+  "tickets": {
+    "category_id": 123456789012345678,
+    "support_role_id": 123456789012345678,
+    "log_channel_id": 123456789012345678
+  },
+  "autorole": {
+    "enabled": true,
+    "role_id": 123456789012345678
+  },
+  "research": {
+    "resources_url": "https://example.org/resources",
+    "guidelines_url": "https://example.org/guidelines",
+    "submission_url": "https://example.org/submit",
+    "contact_email": "research@example.org",
+    "about_text": "ResearchBot supports our research community by providing quick access to resources, submission guidelines, and contact information."
+  },
+  "moderation": {
+    "max_warnings_before_action": 3,
+    "mute_role_id": 123456789012345678
+  },
+  "logging": {
+    "log_joins": true,
+    "log_leaves": true,
+    "log_deleted_messages": true,
+    "log_edited_messages": true,
+    "log_bans": true,
+    "log_kicks": true,
+    "log_timeouts": true,
+    "log_warnings": true,
+    "log_role_updates": true
+  }
+}
